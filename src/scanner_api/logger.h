@@ -17,7 +17,7 @@ public:
     void LogError(const std::string &err)
     {
         std::lock_guard<std::mutex> lock(_mutex);
-        _log_file << "ERROR: " << err  << std::endl;
+        _log_file << "ERROR: " << err << std::endl;
     }
     Logger(const Logger &) = delete;
     Logger &operator=(const Logger &) = delete;

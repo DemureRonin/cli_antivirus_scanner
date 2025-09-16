@@ -27,6 +27,9 @@ public:
           _hash_map(std::move(hash_map))
     {
     }
+    
+    DirectoryScanner(const DirectoryScanner &) = delete;
+    DirectoryScanner &operator=(const DirectoryScanner &) = delete;
 
     FileDataReport ScanDirectory();
 

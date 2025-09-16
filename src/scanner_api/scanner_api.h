@@ -16,11 +16,11 @@
 #define SCANNER_NODISCARD
 #endif
 
-
 #include "scan_report.h"
 
 extern "C"
 {
   SCANNER_NODISCARD SCANNER_API
-  ScanReport RunUtil(const char *csv_path, const char *log_path, const char *directory_path);
+      ScanReport
+      RunUtil(const char *csv_path, const char *log_path, const char *directory_path);
 }

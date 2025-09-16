@@ -33,7 +33,7 @@ public:
             {
                 return std::nullopt;
             }
-            
+
             std::string value = line.substr(pos + 1);
 
             map[key] = value;
