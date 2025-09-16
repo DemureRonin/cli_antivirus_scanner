@@ -19,7 +19,7 @@ public:
         }
 
         std::unordered_map<std::string, std::string> args_map;
-        size_t i = 1;
+        int i = 1;
 
         while (i < argc)
         {
